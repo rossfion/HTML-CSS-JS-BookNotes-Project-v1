@@ -11,7 +11,7 @@ The books JSON data is included in the same JavaScript file. Originally from a M
 
 The Notes (book_notes) for each book are completely unstyled. It is just plain text. 
 
-None of the links work, including the Read More button links. Linking is being reserved for the next version.
+None of the links work, including the Read More button links. Linking is being reserved for the third and (final?) version.
 
 My inspiration for taking on this project in this way comes as a result of learning Vanilla JavaScript from Yanis Smilga through his JavaScript Tutorial and Projects Course on Udemy, as well as going through the <a href="https://www.youtube.com/watch?v=PkZNo7MFNFg&list=PLWKjhJtqVAbleDe3_ZA8h3AO2rXar-q2V" target="_blank">freeCodeCamp JavaScript playlist</a> in preparation for the JavaScript Certification exam. Assistance with CSS, handling accessibility, etc., comes from Kevin Powell (including handling mobile navigation buttons with JavaScript), as well as Yanis.
 
@@ -21,6 +21,8 @@ In the future I will be looking at what happens in the event that there is no co
 
 Coding Addict logo is courtesy of Yanis Smilga.
 
-No AIs (such as ChatGPT) were used in the rebuilding of this project. 
+No AIs (such as ChatGPT) were used in the rebuilding of this project. Just generic online search. And books. And researching online documentation.
 
 No third-party libraries (except for Google Fonts) were used in the rebuilding of this project.
+
+<a href="https://github.com/rossfion/HTML-CSS-JS-BookNotes-Project-v2" target="_blank">Link to the next (second) version</a>.
